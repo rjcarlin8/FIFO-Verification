@@ -1,0 +1,8 @@
+*.vcd
+*.log
+*.vpd
+csrc/
+simv*
+ucli.key
+obj_dir/
+work/
