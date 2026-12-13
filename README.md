@@ -1,6 +1,6 @@
 # Synchronous FIFO: Design and Class-Based Verification
 
-**Status: in progress.** The FIFO RTL is done; the testbench is being built step by step.
+**Status: in progress.** The FIFO RTL, interface and transaction class are done; the rest of the testbench is being built step by step.
 
 A parameterized synchronous FIFO in SystemVerilog, verified with a class-based, UVM-style testbench: constrained-random stimulus, a self-checking scoreboard, functional coverage and SystemVerilog Assertions (SVA). The testbench uses the UVM structure (driver, monitor, scoreboard, environment) in plain SystemVerilog; a port to the UVM library is planned next.
 
@@ -38,7 +38,7 @@ Behavior:
 ## Progress
 
 - [x] FIFO RTL
-- [ ] Interface and transaction class
+- [x] Configuration package, interface and transaction class
 - [ ] Driver and monitor
 - [ ] Scoreboard with reference model
 - [ ] Generator, environment, top module
